@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Sign up | MyDashboard</title><link rel="stylesheet" href="style.css"></head><body class="auth-page"><main class="auth-container"><div class="brand">MyDashboard</div><h1>Create your account</h1><p>Get started with your personal dashboard.</p><form id="signupForm">
+<label for="fullName">Full name</label><input id="fullName" placeholder="Your name" autocomplete="name" required>
+<label for="email">Email</label><input id="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+<label for="password">Password</label><input id="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required>
+<button type="submit">Sign Up</button></form><p id="message" role="status"></p><p>Already registered? <a href="index.html">Login</a></p></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0"></script>
+<script src="supabase.js"></script><script src="script.js"></script></body></html>
